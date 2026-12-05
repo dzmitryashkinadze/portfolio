@@ -9,6 +9,7 @@ const assignments = [
   {
     role: "Data engineering team lead",
     title: "Early detection of clinical trial deviations",
+    href: "/work/clinical-trial-deviations",
     description:
       "Led the data engineering team building a platform designed to detect operational deviations earlier in clinical trials for a major US pharmaceutical company.",
   },

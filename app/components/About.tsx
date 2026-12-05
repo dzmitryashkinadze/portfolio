@@ -1,9 +1,7 @@
 const skills = [
-  { category: "Consulting", items: ["Team coordination", "Agile delivery"] },
-  { category: "Software Development", items: ["Software Design", "Feature-driven Development"] },
-  { category: "NLP / GenAI", items: ["Transformers", "LLMs", "AI Agents"] },
-  { category: "Data Engineering", items: ["ETL Pipelines", "SQL", "DuckDB", "Knowledge Graphs"] },
-  { category: "DevOps / MLOps", items: ["CI/CD", "Cloud Infrastructure", "Model Deployment"] },
+  { category: "Team leadership & delivery", items: ["Technical team leadership", "Stakeholder collaboration", "Agile delivery"] },
+  { category: "Data products", items: ["Requirements definition", "Data pipeline design", "Data governance"] },
+  { category: "Applied GenAI", items: ["Agentic workflows", "LLM evaluation"] },
 ];
 
 const certifications = [
