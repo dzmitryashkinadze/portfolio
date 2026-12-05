@@ -5,51 +5,32 @@ import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 
 const poppins = Poppins({
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
   variable: "--font-poppins",
   display: "swap",
 });
 
+const title = "Dzmitry Ashkinadze | AI & Data Delivery in Life Sciences";
+const description =
+  "Senior Data Science Consultant at BASE Life Science, leading AI and data engineering delivery for clinical trial operations. Based in Basel, Switzerland.";
+
 export const metadata: Metadata = {
-  title: "Dzmitry Ashkinadze - Senior Data Scientist | Dr. Sc. ETH",
-  description: "PhD in bioinformatics with 4+ years of industrial experience building ETL pipelines and scalable AI applications. Based in Basel, Switzerland.",
-  keywords: [
-    "Dzmitry Ashkinadze",
-    "Data Scientist",
-    "NLP Engineer",
-    "GenAI",
-    "Machine Learning",
-    "ETL",
-    "Bioinformatics",
-    "Portfolio",
-  ],
+  title,
+  description,
   authors: [{ name: "Dzmitry Ashkinadze" }],
-  creator: "Dzmitry Ashkinadze",
-  publisher: "Dzmitry Ashkinadze",
+  alternates: { canonical: "https://ashkinadze.org" },
   openGraph: {
     type: "website",
-    locale: "en_US",
     url: "https://ashkinadze.org",
-    title: "Dzmitry Ashkinadze - Senior Data Scientist",
-    description: "PhD in bioinformatics with 4+ years experience building ETL pipelines and scalable AI applications.",
+    title,
+    description,
     siteName: "Dzmitry Ashkinadze Portfolio",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Dzmitry Ashkinadze - Senior Data Scientist",
-    description: "PhD in bioinformatics building ETL pipelines and scalable AI applications.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
+    card: "summary",
+    title,
+    description,
   },
 };
 
@@ -66,11 +47,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="canonical" href="https://ashkinadze.org" />
-      </head>
       <body
-        className={`${poppins.variable} font-sans antialiased`}
+        className={`${poppins.variable} antialiased`}
       >
         {children}
         <Analytics />
